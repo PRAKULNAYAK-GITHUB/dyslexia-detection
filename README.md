@@ -1,4 +1,3 @@
-1️⃣ Dyslexia Detection using Handwriting Analysis
 # Detecting Dyslexia from Handwriting using Deep Learning
 
 ## Overview
@@ -100,6 +99,7 @@ Example output:
 Highlighted strokes
 Model attention regions
 Prediction confidence
+
 
 
 Future Improvements:
